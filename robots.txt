@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://daiwanqiurebecca.github.io/Wanqiu_Dai/sitemap.xml
