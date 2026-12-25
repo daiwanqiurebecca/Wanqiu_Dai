@@ -1,47 +1,50 @@
 name: Check for broken links on site
-
 on:
   workflow_run:
     workflows: [Deploy site]
     types: [completed]
 
+permissions:
+  contents: read
+
 jobs:
   check-links-on-site:
-    # https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#running-a-workflow-based-on-the-conclusion-of-another-workflow
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
-    # available images: https://github.com/actions/runner-images#available-images
+    if: ${{ github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request' }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout 🛎️
-        uses: actions/checkout@v7
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@v7
         with:
-          ruby-version: "3.2.2"
-          bundler-cache: true
-      - name: Update _config.yml ⚙️
-        uses: fjogeleit/yaml-update-action@dffe9a5223d84653c13374032382f6bb5de8e5ef # v0.17.0
-        with:
-          commitChange: false
-          valueFile: "_config.yml"
-          changes: |
-            {
-              "giscus.repo": "${{ github.repository }}",
-              "baseurl": ""
-            }
-      - name: Install and Build 🔧
+          ref: gh-pages
+      - name: Check local links and assets in published HTML
+        shell: python
         run: |
-          sudo apt-get update && sudo apt-get install -y imagemagick
-          pip3 install --upgrade jupyter
-          export JEKYLL_ENV=production
-          bundle exec jekyll build
-      - name: Purge unused CSS 🧹
-        run: |
-          npm install -g purgecss
-          purgecss -c purgecss.config.js
-      - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v2.0.2
-        with:
-          fail: true
-          # only check local links
-          args: --offline --remap '_site(/?.*)/assets/(.*) _site/assets/$2' --verbose --no-progress '_site/**/*.html'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import unquote, urljoin, urlsplit
+
+          site = "https://daiwanqiurebecca.github.io/Wanqiu_Dai/"
+          broken = set()
+
+          class Page(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  for key, value in attrs:
+                      if key not in ("href", "src") or not value or value.startswith("#"):
+                          continue
+                      target = urlsplit(urljoin(urljoin(site, page.as_posix()), value))
+                      if target.netloc != urlsplit(site).netloc:
+                          continue
+                      path = unquote(target.path)
+                      if path == "/Wanqiu_Dai":
+                          path += "/"
+                      if not path.startswith("/Wanqiu_Dai/"):
+                          broken.add((page.as_posix(), value))
+                          continue
+                      local = Path(path.removeprefix("/Wanqiu_Dai/"))
+                      if not local.is_file() and not (local / "index.html").is_file():
+                          broken.add((page.as_posix(), value))
+
+          for page in Path(".").rglob("*.html"):
+              Page().feed(page.read_text(encoding="utf-8"))
+          for source, target in sorted(broken):
+              print(f"{source} -> {target}")
+          raise SystemExit(bool(broken))
