@@ -8,43 +8,28 @@ nav_order: 2
 
 <style>
 .academic-card {
-  margin: 1.8rem 0;
-  padding: 0 clamp(1rem, 3vw, 1.6rem) 1.25rem;
-  border: 1px solid var(--card-border);
-  border-radius: .4rem;
-  overflow: hidden;
-  background: var(--card-bg);
-  --card-border: #a5bce1;
-  --card-bg: #eef4ff;
-  --card-heading-bg: #d4e2f0;
-  --card-heading-text: #233e5a;
-  --card-marker: #4c7194;
+  margin: 1.75rem 0 0;
+  padding: 1.2rem 0 0;
+  border-top: 1px solid var(--global-divider-color, #dce1e5);
+  --section-marker: #617d95;
 }
-html[data-theme="dark"] .academic-card {
-  --card-border: #4e6f9e;
-  --card-bg: #1a273d;
-  --card-heading-bg: #334b65;
-  --card-heading-text: #edf4fc;
-  --card-marker: #a3c2e1;
-}
+html[data-theme="dark"] .academic-card { --section-marker: #9ab2c7; }
 .academic-card h2 {
   display: flex;
   align-items: center;
-  gap: .65rem;
-  margin: 0 calc(-1 * clamp(1rem, 3vw, 1.6rem)) 1.05rem;
-  padding: .55rem clamp(1rem, 3vw, 1.6rem);
-  background: var(--card-heading-bg);
-  color: var(--card-heading-text);
-  font-size: clamp(1.1rem, 2vw, 1.25rem);
+  gap: .55rem;
+  margin: 0 0 .7rem;
+  color: var(--global-text-color, #25282c);
+  font-size: 1.2rem;
   font-weight: 650;
-  line-height: 1.25;
+  line-height: 1.35;
 }
 .academic-card h2::before {
   content: "";
   display: block;
-  flex: 0 0 .45rem;
-  height: .45rem;
-  background: var(--card-marker);
+  flex: 0 0 .4rem;
+  height: .4rem;
+  background: var(--section-marker);
 }
 .academic-card p:last-child { margin-bottom: 0; }
 </style>
