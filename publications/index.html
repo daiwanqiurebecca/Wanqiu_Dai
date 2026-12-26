@@ -14,40 +14,41 @@
   background: var(--card-bg);
   --card-border: #a5bce1;
   --card-bg: #eef4ff;
-  --card-heading-bg: #162e51;
-  --card-heading-text: #fff;
-  --card-marker: #a6c8ff;
+  --card-heading-bg: #d4e2f0;
+  --card-heading-text: #233e5a;
+  --card-marker: #4c7194;
 }
 html[data-theme="dark"] .academic-card {
   --card-border: #4e6f9e;
   --card-bg: #1a273d;
-  --card-heading-bg: #243f67;
-  --card-marker: #a6c8ff;
+  --card-heading-bg: #334b65;
+  --card-heading-text: #edf4fc;
+  --card-marker: #a3c2e1;
 }
 .academic-card h2 {
   display: flex;
   align-items: center;
   gap: .65rem;
   margin: 0 calc(-1 * clamp(1rem, 3vw, 1.6rem)) 1.05rem;
-  padding: .75rem clamp(1rem, 3vw, 1.6rem);
+  padding: .55rem clamp(1rem, 3vw, 1.6rem);
   background: var(--card-heading-bg);
   color: var(--card-heading-text);
-  font-size: clamp(1.35rem, 2.4vw, 1.6rem);
-  font-weight: 700;
+  font-size: clamp(1.1rem, 2vw, 1.25rem);
+  font-weight: 650;
   line-height: 1.25;
 }
 .academic-card h2::before {
   content: "";
   display: block;
-  flex: 0 0 .62rem;
-  height: .62rem;
+  flex: 0 0 .45rem;
+  height: .45rem;
   background: var(--card-marker);
 }
 .academic-card p:last-child { margin-bottom: 0; }
 </style> <section class="academic-card"> <h2 id="conference-paper">Conference paper</h2> <p><strong>(accepted)</strong> <strong>Dai, W.</strong>, Wan, M., &amp; Jiang, Z. (2026, November). <strong>Evaluating LLMs as automatic prosody error detectors for TTS</strong>. In <em>2026 IEEE 15th International Symposium on Chinese Spoken Language Processing (ISCSLP)</em>. IEEE. <a href="https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=22" rel="external nofollow noopener" target="_blank">Conference program</a>.</p> </section> <section class="academic-card"> <h2 id="journal-article">Journal Article</h2> <p><strong>(under review)</strong> <strong>Dai, W.</strong>, &amp; Su, J. (2026). <em>How near is near-native: L2 acquisition of English intonation by Mandarin speakers</em>.</p> </section> <section class="academic-card"> <h2 id="masters-thesis">Master’s thesis</h2> <p><strong>Dai, W.</strong> (2025). <strong>An Experimental Study on Foreign Accents in English Intonation Acquisition by Chinese Speakers</strong>. Master’s thesis, 147 pages.</p> </section> <script>
   (() => {
     const home = new URL("/Wanqiu_Dai/", window.location.origin);
-    const revision = "1798259719";
+    const revision = "1798259747";
     document.querySelectorAll('nav a[href]').forEach((link) => {
       const target = new URL(link.href);
       if (target.origin === home.origin && target.pathname === home.pathname) {
