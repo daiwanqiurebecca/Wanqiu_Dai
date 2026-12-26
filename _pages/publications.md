@@ -6,14 +6,53 @@ nav: true
 nav_order: 2
 ---
 
+<style>
+.academic-card {
+  margin: 1.6rem 0;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid var(--card-border);
+  border-left: 4px solid var(--card-accent);
+  border-radius: .75rem;
+  background: var(--card-bg);
+  --card-accent: #2864a0;
+  --card-border: #d5e4f1;
+  --card-bg: #f2f7fc;
+  --card-heading: #164977;
+}
+.academic-card:nth-of-type(even) {
+  --card-accent: #3879ac;
+  --card-bg: #ebf4fb;
+}
+html[data-theme="dark"] .academic-card {
+  --card-accent: #76b6ed;
+  --card-border: #344e66;
+  --card-bg: #192a3b;
+  --card-heading: #b1d9ff;
+}
+.academic-card h2 { color: var(--card-heading); margin: 0 0 .85rem; font-size: 1.35rem; }
+.academic-card p:last-child { margin-bottom: 0; }
+</style>
+
+<section class="academic-card" markdown="1">
+
 ## Conference paper
 
-Dai, W., Wan, M., & Jiang, Z. (accepted). **Evaluating LLMs as Automatic Prosody Error Detectors for TTS**. Accepted for the proceedings of the IEEE 15th International Symposium on Chinese Spoken Language Processing (ISCSLP 2026), Penang, Malaysia.
+W. Dai, M. Wan, and Z. Jiang, “Evaluating LLMs as Automatic Prosody Error Detectors for TTS,” accepted for publication in *Proc. 2026 IEEE 15th Int. Symp. Chinese Spoken Lang. Process. (ISCSLP)*, Penang, Malaysia. [Conference program](https://iscslp.org/2026/program).
+
+</section>
+
+<section class="academic-card" markdown="1">
 
 ## Journal manuscript
 
 **How Near is Near-native: L2 Acquisition of English Intonation by Mandarin Speakers**. Manuscript submitted for publication, 40 pages.
 
+</section>
+
+<section class="academic-card" markdown="1">
+
 ## Master's thesis
 
 Dai, W. (2025). **An Experimental Study on Foreign Accents in English Intonation Acquisition by Chinese Speakers**. Master's thesis, Beijing Foreign Studies University, 147 pages.
+
+</section>
