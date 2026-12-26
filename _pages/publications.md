@@ -11,23 +11,23 @@ nav_order: 2
   margin: 1.6rem 0;
   padding: clamp(1rem, 3vw, 1.6rem);
   border: 1px solid var(--card-border);
-  border-left: 4px solid var(--card-accent);
-  border-radius: .75rem;
+  border-left: 3px solid var(--card-accent);
+  border-radius: .3rem;
   background: var(--card-bg);
-  --card-accent: #2864a0;
-  --card-border: #d5e4f1;
-  --card-bg: #f2f7fc;
-  --card-heading: #164977;
+  --card-accent: #47627c;
+  --card-border: #d9e1e8;
+  --card-bg: #f6f8fa;
+  --card-heading: #263e56;
 }
 .academic-card:nth-of-type(even) {
-  --card-accent: #3879ac;
-  --card-bg: #ebf4fb;
+  --card-accent: #5b7186;
+  --card-bg: #f0f4f7;
 }
 html[data-theme="dark"] .academic-card {
-  --card-accent: #76b6ed;
-  --card-border: #344e66;
-  --card-bg: #192a3b;
-  --card-heading: #b1d9ff;
+  --card-accent: #8ba9c4;
+  --card-border: #34465a;
+  --card-bg: #202a36;
+  --card-heading: #c2d3e3;
 }
 .academic-card h2 { color: var(--card-heading); margin: 0 0 .85rem; font-size: 1.35rem; }
 .academic-card p:last-child { margin-bottom: 0; }
@@ -37,7 +37,7 @@ html[data-theme="dark"] .academic-card {
 
 ## Conference paper
 
-W. Dai, M. Wan, and Z. Jiang, “Evaluating LLMs as Automatic Prosody Error Detectors for TTS,” accepted for publication in *Proc. 2026 IEEE 15th Int. Symp. Chinese Spoken Lang. Process. (ISCSLP)*, Penang, Malaysia. [Conference program](https://iscslp.org/2026/program).
+**(accepted)** Dai, W., Wan, M., & Jiang, Z. (2026). **Evaluating LLMs as automatic prosody error detectors for TTS**. In *2026 IEEE 15th International Symposium on Chinese Spoken Language Processing (ISCSLP)*. IEEE. [Conference program](https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=22).
 
 </section>
 
@@ -45,7 +45,7 @@ W. Dai, M. Wan, and Z. Jiang, “Evaluating LLMs as Automatic Prosody Error Dete
 
 ## Journal Article
 
-**How Near is Near-native: L2 Acquisition of English Intonation by Mandarin Speakers**. Under review.
+**(under review)** **How Near is Near-native: L2 Acquisition of English Intonation by Mandarin Speakers**.
 
 </section>
 
