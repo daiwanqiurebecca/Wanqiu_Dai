@@ -22,20 +22,20 @@ latest_posts:
   border-left: 3px solid var(--card-accent);
   border-radius: .3rem;
   background: var(--card-bg);
-  --card-accent: #47627c;
-  --card-border: #d9e1e8;
-  --card-bg: #f6f8fa;
-  --card-heading: #263e56;
+  --card-accent: #315477;
+  --card-border: #afc3d6;
+  --card-bg: #e2ecf6;
+  --card-heading: #173653;
 }
 .academic-card:nth-of-type(even) {
-  --card-accent: #5b7186;
-  --card-bg: #f0f4f7;
+  --card-accent: #3e6182;
+  --card-bg: #d9e6f2;
 }
 html[data-theme="dark"] .academic-card {
-  --card-accent: #8ba9c4;
-  --card-border: #34465a;
-  --card-bg: #202a36;
-  --card-heading: #c2d3e3;
+  --card-accent: #91b0ce;
+  --card-border: #455e77;
+  --card-bg: #24384c;
+  --card-heading: #d0e3f6;
 }
 .academic-card h2 { color: var(--card-heading); margin: 0 0 .85rem; font-size: 1.35rem; }
 .academic-card p:last-child { margin-bottom: 0; }
@@ -90,11 +90,11 @@ Linguistics Specialist, Text-to-Speech (TTS) Department
 
 ## Publications
 
-**(accepted)** Dai, W., Wan, M., & Jiang, Z. (2026). **Evaluating LLMs as automatic prosody error detectors for TTS**. In *2026 IEEE 15th International Symposium on Chinese Spoken Language Processing (ISCSLP)*. IEEE. [Conference program](https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=22).
+**(accepted)** **Dai, W.**, Wan, M., & Jiang, Z. (2026, November). **Evaluating LLMs as automatic prosody error detectors for TTS**. In *2026 IEEE 15th International Symposium on Chinese Spoken Language Processing (ISCSLP)*. IEEE. [Conference program](https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=22).
 
-**(under review)** **How Near is Near-native: L2 Acquisition of English Intonation by Mandarin Speakers**.
+**(under review)** **Dai, W.**, & Su, J. (2026). *How near is near-native: L2 acquisition of English intonation by Mandarin speakers*.
 
-Dai, W. (2025). **An Experimental Study on Foreign Accents in English Intonation Acquisition by Chinese Speakers**. Master’s thesis, Beijing Foreign Studies University, 147 pp.
+**Dai, W.** (2025). **An Experimental Study on Foreign Accents in English Intonation Acquisition by Chinese Speakers**. Master’s thesis, 147 pages.
 
 [View full publication details]({{ '/publications/' | relative_url }})
 
@@ -108,7 +108,7 @@ Dai, W. (2025). **An Experimental Study on Foreign Accents in English Intonation
 Oral presentation, [ISCSLP 2026](https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=22), Penang, Malaysia, 2026.
 
 **Towards Automatic ToBI Annotation of English Prosody Produced by Mandarin Speakers: A Speech Foundation Model-Based Pilot Study**  
-Oral presentation, [Buckeye East Asian Linguistics Forum 7 (BEAL Forum 7)](https://easc.osu.edu/events/beal-7), online, 2026.
+Oral presentation, [Buckeye East Asian Linguistics Forum 7 (BEAL Forum 7)](https://easc.osu.edu/events/beal-7), The Ohio State University, online, 2026.
 
 **Human Perception of Lengthening Errors in Mandarin Text-to-Speech: Acoustic Correlates and a Comparison with Gemini**  
 Oral presentation, Fourth Beijing–Shanghai–Hong Kong–Macao Postgraduate Forum on Chinese Studies, Macau, China, 2026.
