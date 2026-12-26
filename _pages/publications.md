@@ -8,28 +8,43 @@ nav_order: 2
 
 <style>
 .academic-card {
-  margin: 1.6rem 0;
-  padding: clamp(1rem, 3vw, 1.6rem);
+  margin: 1.8rem 0;
+  padding: 0 clamp(1rem, 3vw, 1.6rem) 1.25rem;
   border: 1px solid var(--card-border);
-  border-left: 3px solid var(--card-accent);
-  border-radius: .3rem;
+  border-radius: .4rem;
+  overflow: hidden;
   background: var(--card-bg);
-  --card-accent: #315477;
-  --card-border: #afc3d6;
-  --card-bg: #e2ecf6;
-  --card-heading: #173653;
-}
-.academic-card:nth-of-type(even) {
-  --card-accent: #3e6182;
-  --card-bg: #d9e6f2;
+  --card-border: #a5bce1;
+  --card-bg: #eef4ff;
+  --card-heading-bg: #162e51;
+  --card-heading-text: #fff;
+  --card-marker: #a6c8ff;
 }
 html[data-theme="dark"] .academic-card {
-  --card-accent: #91b0ce;
-  --card-border: #455e77;
-  --card-bg: #24384c;
-  --card-heading: #d0e3f6;
+  --card-border: #4e6f9e;
+  --card-bg: #1a273d;
+  --card-heading-bg: #243f67;
+  --card-marker: #a6c8ff;
 }
-.academic-card h2 { color: var(--card-heading); margin: 0 0 .85rem; font-size: 1.35rem; }
+.academic-card h2 {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin: 0 calc(-1 * clamp(1rem, 3vw, 1.6rem)) 1.05rem;
+  padding: .75rem clamp(1rem, 3vw, 1.6rem);
+  background: var(--card-heading-bg);
+  color: var(--card-heading-text);
+  font-size: clamp(1.35rem, 2.4vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.academic-card h2::before {
+  content: "";
+  display: block;
+  flex: 0 0 .62rem;
+  height: .62rem;
+  background: var(--card-marker);
+}
 .academic-card p:last-child { margin-bottom: 0; }
 </style>
 
