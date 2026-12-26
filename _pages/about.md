@@ -93,7 +93,7 @@ Linguistics Specialist, Text-to-Speech (TTS) Department
 
 **(accepted)** **Dai, W.**, Wan, M., & Jiang, Z. (2026, November). **Evaluating LLMs as automatic prosody error detectors for TTS**. In *2026 IEEE 15th International Symposium on Chinese Spoken Language Processing (ISCSLP)*. IEEE. [Conference program](https://iscslp.org/2026/ISCSLP2026_Program_Book.pdf#page=22).
 
-**(under review)** **Dai, W.**, & Su, J. (2026). *How near is near-native: L2 acquisition of English intonation by Mandarin speakers*.
+**(under review)** **Dai, W.**, & Su, J. (2026). **How near is near-native: L2 acquisition of English intonation by Mandarin speakers**. Journal article.
 
 **Dai, W.** (2025). **An Experimental Study on Foreign Accents in English Intonation Acquisition by Chinese Speakers**. Master’s thesis, 147 pages.
 

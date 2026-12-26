@@ -46,7 +46,7 @@ html[data-theme="dark"] .academic-card { --section-marker: #9ab2c7; }
 
 ## Journal Article
 
-**(under review)** **Dai, W.**, & Su, J. (2026). *How near is near-native: L2 acquisition of English intonation by Mandarin speakers*.
+**(under review)** **Dai, W.**, & Su, J. (2026). **How near is near-native: L2 acquisition of English intonation by Mandarin speakers**. Journal article.
 
 </section>
 
