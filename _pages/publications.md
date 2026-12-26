@@ -16,33 +16,34 @@ nav_order: 2
   background: var(--card-bg);
   --card-border: #a5bce1;
   --card-bg: #eef4ff;
-  --card-heading-bg: #162e51;
-  --card-heading-text: #fff;
-  --card-marker: #a6c8ff;
+  --card-heading-bg: #d4e2f0;
+  --card-heading-text: #233e5a;
+  --card-marker: #4c7194;
 }
 html[data-theme="dark"] .academic-card {
   --card-border: #4e6f9e;
   --card-bg: #1a273d;
-  --card-heading-bg: #243f67;
-  --card-marker: #a6c8ff;
+  --card-heading-bg: #334b65;
+  --card-heading-text: #edf4fc;
+  --card-marker: #a3c2e1;
 }
 .academic-card h2 {
   display: flex;
   align-items: center;
   gap: .65rem;
   margin: 0 calc(-1 * clamp(1rem, 3vw, 1.6rem)) 1.05rem;
-  padding: .75rem clamp(1rem, 3vw, 1.6rem);
+  padding: .55rem clamp(1rem, 3vw, 1.6rem);
   background: var(--card-heading-bg);
   color: var(--card-heading-text);
-  font-size: clamp(1.35rem, 2.4vw, 1.6rem);
-  font-weight: 700;
+  font-size: clamp(1.1rem, 2vw, 1.25rem);
+  font-weight: 650;
   line-height: 1.25;
 }
 .academic-card h2::before {
   content: "";
   display: block;
-  flex: 0 0 .62rem;
-  height: .62rem;
+  flex: 0 0 .45rem;
+  height: .45rem;
   background: var(--card-marker);
 }
 .academic-card p:last-child { margin-bottom: 0; }
