@@ -43,9 +43,9 @@ W. Dai, M. Wan, and Z. Jiang, “Evaluating LLMs as Automatic Prosody Error Dete
 
 <section class="academic-card" markdown="1">
 
-## Journal manuscript
+## Journal Article
 
-**How Near is Near-native: L2 Acquisition of English Intonation by Mandarin Speakers**. Manuscript submitted for publication, 40 pages.
+**How Near is Near-native: L2 Acquisition of English Intonation by Mandarin Speakers**. Under review.
 
 </section>
 
@@ -56,3 +56,17 @@ W. Dai, M. Wan, and Z. Jiang, “Evaluating LLMs as Automatic Prosody Error Dete
 Dai, W. (2025). **An Experimental Study on Foreign Accents in English Intonation Acquisition by Chinese Speakers**. Master's thesis, Beijing Foreign Studies University, 147 pages.
 
 </section>
+
+<script>
+  (() => {
+    const home = new URL({{ '/' | relative_url | jsonify }}, window.location.origin);
+    const revision = {{ site.time | date: '%s' | jsonify }};
+    document.querySelectorAll('nav a[href]').forEach((link) => {
+      const target = new URL(link.href);
+      if (target.origin === home.origin && target.pathname === home.pathname) {
+        target.searchParams.set('v', revision);
+        link.href = target.href;
+      }
+    });
+  })();
+</script>
