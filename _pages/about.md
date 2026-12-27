@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 subtitle: >
-  <span lang="zh-Hans">代婉秋</span> · <span title="Mandarin IPA in family-name-first order">/tai˥˩ uan˨˩˦ tɕʰiou˥/</span>
+  <span lang="zh-Hans">代婉秋</span> · <span class="name-ipa" title="Mandarin IPA in family-name-first order">/tai˥˩ wan˨˩˦ tɕʰiu˥/</span>
   <a class="name-audio" href="assets/audio/dai-wanqiu-mandarin.mp3" aria-label="Play the pronunciation of 代婉秋" title="Hear 代婉秋" onclick="const clip = document.getElementById('name-pronunciation'); if (clip) { event.preventDefault(); clip.currentTime = 0; clip.play().catch(() => window.location.assign(this.href)); }"><i class="fa-solid fa-volume-high" aria-hidden="true"></i></a>
 
 selected_papers: false
@@ -15,6 +15,13 @@ latest_posts:
 ---
 
 <style>
+@font-face {
+  font-family: "Charis SIL";
+  src: url("{{ '/assets/CharisSIL-Regular.woff2' | relative_url }}") format("woff2");
+  font-display: swap;
+}
+.name-ipa { font-family: "Charis SIL", "Doulos SIL", Gentium, serif; }
+
 .academic-card {
   margin: 1.75rem 0 0;
   padding: 1.2rem 0 0;
